@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore Basic CSS</title>
+    <!--eta internal css-->
+    <style>
+        /*tag ke call korle tag er name tarpor 2nd braket{}*/
+        span{
+            color:blueviolet ;
+        }
+        /*class dore call korle class name er age dot(.) dite hoi*/
+        .roky{
+            color:chocolate;
+        }
+        .kabul{
+            background-color: rgb(239, 209, 196);
+        }
+        /*id dore call korle id name er age hesh(#) dite hoi*/
+        #abul{
+            background-color:aqua;
+            width: 50%;
+        }
+        #babul{
+            text-align: center;
+            background-color: aquamarine;
+        }
+        /*CSS a "Attribute" ke nicher style a call korte hoi. */
+        /* Tag and 2nd braket{} er maje 3rd braket[] diye tar vitor oi "attribute" tar name and value [name="value"] boshai dile hoi jabe. */
+        input[type="password"]{
+            color: red;
+        }
+    </style>
+</head>
+<body>
+    <h2>Explore Basic CSS</h2>
+    <h4>CSS meaning - Cascading style sheet.</h4>
+    <p>
+        CSS 3 vabe lekha jai.
+        <ol>
+            <li>Inline</li>
+            <li>Internal</li>
+            <li>Extarnal</li>
+        </ol>
+    </p>
+    <p>
+        <h2>Inline</h2>
+        <p style="color:blue; background-color: greenyellow; width: 60%;"> Inline-- html tag er vitor "style" attribute use kore css bebohar kora hoi. </p>
+    </p>
+    <h3>
+        CSS a onk doroner selector ace. tar modde "id" and "class" beshi use korbo. Internal and External css a "id" and "class" selector use kora hoi. <br>
+        id -- eta unique 1 name a 1ta id 1 bar use kora jabe. <br>
+        class -- 1ta class diye onk gula ke select kora jai.
+    </h3>
+    
+    <p>
+        <h2>Internal</h2>
+        <span>Internal-- head tag er vitor "style" tag use kore CSS apply kora hoi.</span>
+        <p class="roky" >Eta te 1ta "class" use kora hoiyeche. </p>
+        <p class="roky" >Eta te 1ta "class" use kora hoiyeche.</p>
+        <p class="roky" id="babul">Eta te 1ta "class" and 1ta "id" use kora hoiyeche.</p>
+        <p id="abul">Eta te 1ta "id" use kora hoiyeche.</p>
+    </p>
+    <!-- ekta tag a ekadik class add kora jai. kintu "class" attribute alada kore ekadik bar lekha lage na. ektar vitor space diye lekhe dile hobe -->
+    <h3>
+        Ekta tag a ekadik class add kora jai. kintu "class" attribute alada kore ekadik bar lekha lage na. ektar vitor space diye lekhe dile hobe.
+    </h3>
+    <p class="roky kabul">Eta te 2 ta class use kora hoiyeche.</p>
+    <p>
+        <h2>Extarnal </h2>
+        <p>-- Alada CSS file create kore External CSS use kora hoi.</p>
+    </p>
+    <p>
+        <h3>How to call a "attribute" in CSS?</h3>
+        <p>
+            -- Tag and 2nd braket{} er maje 3rd braket[] diye tar vitor oi "attribute" tar name and value [name="value"] boshai dile hoi jabe. 
+        </p>
+        <form action="">
+            <input type="text"> <br>
+            <input type="password" name="" id="">
+        </form>
+    </p>
+
+    <p>
+        <a href="border.html"><h2>Border</h2></a>
+    </p>
+    <p>
+        <a href="external.html"><h2>External CSS</h2></a>
+    </p>
+    
+</body>
+</html>

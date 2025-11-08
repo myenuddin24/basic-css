@@ -1,0 +1,28 @@
+.school{
+    width: 50%;
+    padding: 20px;
+    border: 10px solid red;
+    border-radius: 20px;
+    margin: 20px;
+    /* box-shadow: offset-x offset-y blur-radius spread-radius color; */
+    /* offset-x & offset-y must dite hobe. */
+    box-shadow: 20px 20px 10px 10px rgb(170, 235, 169) ;
+}
+.first{
+    background-color: aqua;
+    
+}
+.second{
+    background-color: greenyellow;
+}
+.third{
+    background-color: rgba(137, 43, 226, 0.74);
+}
+.forth{
+    background-color: rgba(54, 109, 211, 0.856);
+}
+
+.bangla{
+    height:400px;
+    background-image:url('../cover.jpg') ;
+}
